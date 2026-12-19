@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
   role: {en:"HR Coordinator | Data & ERP Projects",ar:"منسق موارد بشرية | تحليل البيانات وذكاء الأعمال"},
   location: {en:"Eastern Province, Saudi Arabia",ar:"المنطقة الشرقية، السعودية"},
   availability: {en:"Targeting Junior Data Analyst & ERP Analyst / Support roles",ar:"أبحث عن فرص في تحليل البيانات وذكاء الأعمال وتحليلات الموارد البشرية"},
-  email:"abdullahalfrih8@gmail.com",
+  email:"abdullahalfraih8@gmail.com",
   phone:"+966565529163",
   linkedin:"https://www.linkedin.com/in/abdullah-alfraih-58a8a0404/",
   github:"https://github.com/Abdullah-Alfraih",
